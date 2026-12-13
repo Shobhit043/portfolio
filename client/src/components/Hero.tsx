@@ -5,6 +5,7 @@ import {
   GeeksforGeeksIcon,
   GithubIcon,
   KaggleIcon,
+  LeetcodeIcon,
   LinkedinIcon,
 } from "@/components/BrandIcons";
 import { PROFILE } from "@/data/portfolio";
@@ -15,6 +16,7 @@ function ProfileChipLogo({ label }: { label: string }) {
   const lower = label.toLowerCase();
   if (lower.includes("github")) return <GithubIcon className="h-3.5 w-3.5 shrink-0 text-primary" />;
   if (lower.includes("linkedin")) return <LinkedinIcon className="h-3.5 w-3.5 shrink-0 text-primary" />;
+  if (lower.includes("leetcode")) return <LeetcodeIcon className="h-3.5 w-3.5 shrink-0 text-primary" />;
   if (lower.includes("codeforces")) return <CodeforcesIcon className="h-3.5 w-3.5 shrink-0 text-primary" />;
   if (lower.includes("codechef")) return <CodechefIcon className="h-3.5 w-3.5 shrink-0 text-primary" />;
   if (lower.includes("geeksforgeeks")) return <GeeksforGeeksIcon className="h-3.5 w-3.5 shrink-0 text-primary" />;

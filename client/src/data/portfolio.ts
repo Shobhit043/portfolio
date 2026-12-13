@@ -63,6 +63,7 @@ export const PROFILE = {
   competitiveProfiles: [
     { label: "GitHub", url: "https://github.com/Shobhit043" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/shobhit-choudhry-319433230" },
+    { label: "LeetCode", url: "https://leetcode.com/u/Shobhit043/" },
     { label: "Codeforces (Pupil)", url: "https://codeforces.com" },
     { label: "CodeChef (3-star)", url: "https://www.codechef.com" },
     { label: "GeeksforGeeks (700+ DSA)", url: "https://www.geeksforgeeks.org" },
