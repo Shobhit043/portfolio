@@ -64,10 +64,10 @@ export const PROFILE = {
     { label: "GitHub", url: "https://github.com/Shobhit043" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/shobhit-choudhry-319433230" },
     { label: "LeetCode", url: "https://leetcode.com/u/Shobhit043/" },
-    { label: "Codeforces (Pupil)", url: "https://codeforces.com" },
-    { label: "CodeChef (3-star)", url: "https://www.codechef.com" },
-    { label: "GeeksforGeeks (700+ DSA)", url: "https://www.geeksforgeeks.org" },
-    { label: "Kaggle", url: "https://www.kaggle.com" },
+    { label: "Codeforces (Pupil)", url: "https://codeforces.com/profile/Dumb043" },
+    { label: "CodeChef (3-star)", url: "https://www.codechef.com/users/dumb043" },
+    { label: "GeeksforGeeks (700+ DSA)", url: "https://www.geeksforgeeks.org/profile/043dumb" },
+    { label: "Kaggle", url: "https://www.kaggle.com/shobhit043" },
   ],
 };
 
