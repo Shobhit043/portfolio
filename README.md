@@ -1,4 +1,4 @@
-# Shobhit Choudhry — Developer Portfolio
+# Developer Portfolio
 
 A full-stack developer portfolio built with **React, TypeScript, Tailwind CSS, shadcn/ui, Motion, Node.js, Express.js, and Resend**.
 
